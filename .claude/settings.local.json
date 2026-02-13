@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(py -c:*)",
+      "Bash(../xuni/Scripts/py:*)",
+      "Bash(xuni/Scripts/python.exe -c \"import pandas, sklearn, numpy, matplotlib; print\\(''pandas:'', pandas.__version__\\); print\\(''sklearn:'', sklearn.__version__\\); print\\(''numpy:'', numpy.__version__\\)\")",
+      "Bash(dir:*)",
+      "Bash(npm install:*)",
+      "Bash(py:*)",
+      "Bash(curl:*)",
+      "Bash(timeout:*)",
+      "Bash(taskkill:*)",
+      "Bash(netstat:*)",
+      "Bash(findstr:*)",
+      "Bash(ls:*)",
+      "Bash(python:*)",
+      "Bash(npm run dev)"
+    ]
+  }
+}
